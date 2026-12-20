@@ -8,6 +8,7 @@ set nobackup
 let mapleader = " "
 nnoremap <leader>e :Explore<CR>
 nnoremap <leader>f :browse oldfiles<CR>
+nnoremap <leader>w :set wrap!<CR>
 
 " Use the internal diff if available.
 " Otherwise use the special 'diffexpr' for Windows.
