@@ -4,6 +4,8 @@ source $VIMRUNTIME/vimrc_example.vim
 set noundofile
 set noswapfile
 set nobackup
+set number
+set cursorline
 
 let mapleader = " "
 nnoremap <leader>e :Explore<CR>
