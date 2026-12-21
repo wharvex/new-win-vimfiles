@@ -6,6 +6,12 @@ set noswapfile
 set nobackup
 set number
 set cursorline
+set termguicolors
+let &t_us = "\<Esc>[4m"
+let &t_ue = "\<Esc>[24m"
+
+highlight clear CursorLine
+highlight CursorLine cterm=underline ctermbg=NONE gui=underline guibg=NONE guisp=White
 
 let mapleader = " "
 nnoremap <leader>e :Explore<CR>
