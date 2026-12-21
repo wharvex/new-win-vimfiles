@@ -1,12 +1,22 @@
 " Vim with all enhancements
 source $VIMRUNTIME/vimrc_example.vim
 
+syntax on
+
 set noundofile
 set noswapfile
 set nobackup
 set number
 set cursorline
 set termguicolors
+set path+=**
+set wildmenu
+
+set scrolloff=0
+set nowrap
+set incsearch
+set expandtab
+
 let &t_us = "\<Esc>[4m"
 let &t_ue = "\<Esc>[24m"
 
